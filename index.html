@@ -1,0 +1,1499 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Дворец Спорта — Олимп</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/x-icon" href="img/logo.png" />
+  </head>
+  <body>
+    
+    <div id="modal-login" class="modal-overlay">
+      <div class="modal">
+        <a href="#" class="modal-close" title="Закрыть">&#10005;</a>
+        <div class="modal-title">Вход</div>
+        <p class="modal-sub">Войдите в личный кабинет для записи в секции.</p>
+        <div class="form-group">
+          <label>E-mail</label>
+          <input type="email" placeholder="example@mail.ru" />
+        </div>
+        <div class="form-group">
+          <label>Пароль</label>
+          <input type="password" placeholder="Введите пароль" />
+        </div>
+        <button class="modal-submit">Войти</button>
+        <p class="modal-switch">
+          Нет аккаунта? <a href="#modal-register">Зарегистрироваться</a>
+        </p>
+      </div>
+    </div>
+
+    <div id="modal-register" class="modal-overlay">
+      <div class="modal">
+        <a href="#" class="modal-close" title="Закрыть">&#10005;</a>
+        <div class="modal-title">Регистрация</div>
+        <p class="modal-sub">
+          Создайте аккаунт для выбора секций и проживания.
+        </p>
+        <div class="form-group">
+          <label>Имя и фамилия</label>
+          <input type="text" placeholder="Иван Иванов" />
+        </div>
+        <div class="form-group">
+          <label>E-mail</label>
+          <input type="email" placeholder="example@mail.ru" />
+        </div>
+        <div class="form-group">
+          <label>Телефон</label>
+          <input type="tel" placeholder="+7 (___) ___-__-__" />
+        </div>
+        <div class="form-group">
+          <label>Пароль</label>
+          <input type="password" placeholder="Придумайте пароль" />
+        </div>
+        <button class="modal-submit">Создать аккаунт</button>
+        <p class="modal-switch">
+          Уже есть аккаунт? <a href="#modal-login">Войти</a>
+        </p>
+      </div>
+    </div>
+
+    
+    <input type="checkbox" class="burger-toggle" id="burger" />
+    <header>
+      <div class="header-inner">
+        <a href="#hero" class="logo">
+          <div
+            class="logo-mark"
+            style="background: none; overflow: hidden; padding: 0"
+          >
+            <img
+              src="img/logo.png"
+              alt="Олимп"
+            />
+          </div>
+          <div>
+            <div class="logo-name">Олимп</div>
+            <div class="logo-sub">Дворец спорта</div>
+          </div>
+        </a>
+
+        <nav>
+          <a href="#activities">Виды спорта</a>
+          <a href="#news">Новости</a>
+          <a href="#services">Секции</a>
+          <a href="#schedule">Расписание</a>
+          <a href="#docs">Документы</a>
+          <a href="#footer">Контакты</a>
+        </nav>
+
+        <div class="hdr-right">
+          <div class="hdr-contacts">
+            <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+            <a href="mailto:info@victoria-sport.ru">info@victoria-sport.ru</a>
+          </div>
+          <div class="hdr-auth">
+            <button onclick="location.hash = 'modal-login'">Войти</button>
+            <button
+              class="btn-login-red"
+              onclick="location.hash = 'modal-register'"
+            >
+              Регистрация
+            </button>
+          </div>
+        </div>
+
+        <label class="burger-label" for="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </label>
+      </div>
+    </header>
+
+    <nav class="mobile-nav">
+      <a href="#activities">Виды спорта</a>
+      <a href="#news">Новости</a>
+      <a href="#services">Секции</a>
+      <a href="#schedule">Расписание</a>
+      <a href="#docs">Документы</a>
+      <a href="#footer">Контакты</a>
+      <div class="m-auth">
+        <button onclick="location.hash = 'modal-login'">Войти</button>
+        <button class="mr" onclick="location.hash = 'modal-register'">
+          Регистрация
+        </button>
+      </div>
+    </nav>
+
+    
+    <section id="hero">
+      <div class="hero-l">
+        <div class="hero-tag"><span>Дворец спорта «Олимп»</span></div>
+        <h1 class="display hero-headline">
+          Спорт.<br /><em style="color: var(--red); font-style: normal"
+            >Здоровье.</em
+          ><br />Победа.
+        </h1>
+        <p class="body-sm" style="max-width: 440px; margin-top: 24px">
+          Современный многофункциональный спортивный комплекс. Профессиональные
+          секции для детей и взрослых, опытные тренеры и развитая инфраструктура
+          — всё для вашего роста.
+        </p>
+        <div class="hero-cta">
+          <a href="#modal-register" class="btn btn-red">Записаться в секцию</a>
+          <a href="#activities" class="btn">Узнать больше</a>
+        </div>
+        <div class="hero-contacts">
+          <div class="hc-item">
+            <span class="hc-lbl">Телефон</span>
+            <a href="tel:+74951234567" class="hc-val">+7 (495) 123-45-67</a>
+          </div>
+          <div class="hc-item">
+            <span class="hc-lbl">E-mail</span>
+            <a href="mailto:info@victoria-sport.ru" class="hc-val"
+              >info@victoria-sport.ru</a
+            >
+          </div>
+          <div class="hc-item">
+            <span class="hc-lbl">Режим работы</span>
+            <span class="hc-val">08:00 — 22:00</span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="hero-r"
+        style="
+          background-image: url(&quot;img/building.png&quot;);
+          background-size: cover;
+          background-position: center;
+        "
+      >
+        <div class="hero-r-bg"></div>
+        <div class="hero-r-content">
+          <div class="hero-bignum"><span>Секций</span>15+</div>
+          <div class="hero-divider"></div>
+          <div class="hero-bignum"><span>Спортсменов</span>2 000</div>
+          <div class="hero-divider"></div>
+          <div class="hero-badge">
+            <div class="big">25</div>
+            <div class="sm">лет работы</div>
+          </div>
+          <p class="hero-r-cite">
+            Олимпийский бассейн 50 м &middot; Ледовая арена<br />Залы
+            единоборств &middot; Манеж &middot; Фитнес-центр
+          </p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="activities" class="section" style="background: var(--off)">
+      <div class="wrap">
+        <div class="section-hd">
+          <div class="section-hd-l">
+            <span class="eyebrow">Что мы предлагаем</span>
+            <h2 class="h2">Виды деятельности<br />и инфраструктура</h2>
+          </div>
+          <a href="#services" class="btn">Все услуги</a>
+        </div>
+        <div class="act-grid">
+          <div class="act-card">
+            <div class="act-card-img">
+              <img src="img/swimming.png" alt="Плавание" />
+            </div>
+            <div class="act-n">01</div>
+            <div class="act-icon"></div>
+            <div class="act-title">Плавание</div>
+            <p class="act-desc">
+              Олимпийский бассейн 50&nbsp;м и детская чаша 25&nbsp;м. Секции для
+              взрослых и детей от 3 лет. Спортивное и оздоровительное плавание.
+            </p>
+          </div>
+          <div class="act-card">
+            <div class="act-card-img">
+              <img src="img/martial-arts.png" alt="Единоборства" />
+            </div>
+            <div class="act-n">02</div>
+            <div class="act-icon"></div>
+            <div class="act-title">Единоборства</div>
+            <p class="act-desc">
+              Залы для борьбы, бокса, дзюдо, самбо. Профессиональные тренеры с
+              международным опытом. Соревнования и спарринги.
+            </p>
+          </div>
+          <div class="act-card">
+            <div class="act-card-img">
+              <img src="img/team.png" alt="Командные виды спорта" />
+            </div>
+            <div class="act-n">03</div>
+            <div class="act-icon"></div>
+            <div class="act-title">Командные виды спорта</div>
+            <p class="act-desc">
+              Волейбол, баскетбол, мини-футбол. Крытые арены с трибунами.
+              Корпоративные лиги и турниры выходного дня.
+            </p>
+          </div>
+          <div class="act-card">
+            <div class="act-card-img">
+              <img src="img/athletics.png" alt="Лёгкая атлетика" />
+            </div>
+            <div class="act-n">04</div>
+            <div class="act-icon"></div>
+            <div class="act-title">Лёгкая атлетика</div>
+            <p class="act-desc">
+              Манеж с беговыми дорожками, сектор прыжков и метаний. Подготовка к
+              соревнованиям любого уровня.
+            </p>
+          </div>
+          <div class="act-card">
+            <div class="act-card-img">
+              <img src="img/gym.png" alt="Фитнес" />
+            </div>
+            <div class="act-n">05</div>
+            <div class="act-icon"></div>
+            <div class="act-title">Фитнес и тренажёрный зал</div>
+            <p class="act-desc">
+              800&nbsp;кв.м. современного оборудования. Персональные тренировки,
+              йога, пилатес, функциональный тренинг.
+            </p>
+          </div>
+          <div class="act-card">
+            <div class="act-card-img">
+              <img src="img/gymnastics.png" alt="Гимнастика" />
+            </div>
+            <div class="act-n">06</div>
+            <div class="act-icon"></div>
+            <div class="act-title">Гимнастика и танцы</div>
+            <p class="act-desc">
+              Художественная и спортивная гимнастика, акробатика, хореография.
+              Залы с зеркалами и профессиональным покрытием.
+            </p>
+          </div>
+        </div>
+        <div class="infra-bar">
+          <div class="infra-item">
+            <div class="infra-dot"></div>
+            <span>Бассейн 50 м</span>
+          </div>
+          <div class="infra-item">
+            <div class="infra-dot"></div>
+            <span>Ледовая арена</span>
+          </div>
+          <div class="infra-item">
+            <div class="infra-dot"></div>
+            <span>Залы единоборств</span>
+          </div>
+          <div class="infra-item">
+            <div class="infra-dot"></div>
+            <span>Фитнес-центр</span>
+          </div>
+          <div class="infra-item">
+            <div class="infra-dot"></div>
+            <span>Медицинский центр</span>
+          </div>
+          <div class="infra-item">
+            <div class="infra-dot"></div>
+            <span>Гостиница</span>
+          </div>
+          <div class="infra-item">
+            <div class="infra-dot"></div>
+            <span>Кафе и ресторан</span>
+          </div>
+          <div class="infra-item">
+            <div class="infra-dot"></div>
+            <span>Парковка 500 мест</span>
+          </div>
+          <div class="infra-item">
+            <div class="infra-dot"></div>
+            <span>Конференц-залы</span>
+          </div>
+          <div class="infra-item">
+            <div class="infra-dot"></div>
+            <span>Магазин экипировки</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="news" class="section" style="background: var(--white)">
+      <div class="wrap">
+        <div class="section-hd">
+          <div class="section-hd-l">
+            <span class="eyebrow">Лента событий</span>
+            <h2 class="h2">Новости и мероприятия</h2>
+          </div>
+          <a href="#" class="btn">Все новости</a>
+        </div>
+        <div class="news-scroll">
+          <div class="news-list">
+            <div class="news-card">
+              <div class="news-meta">
+                <span class="news-date">12 мая 2025</span
+                ><span class="news-cat">Соревнования</span>
+              </div>
+              <div class="news-title">
+                Открытый чемпионат по плаванию — 2025
+              </div>
+              <p class="news-body">
+                Ежегодный городской чемпионат пройдёт на базе нашего дворца
+                спорта. Участие могут принять все желающие от 8 лет.
+              </p>
+              <a href="#" class="news-more">Подробнее</a>
+            </div>
+            <div class="news-card">
+              <div class="news-meta">
+                <span class="news-date">3 мая 2025</span
+                ><span class="news-cat">Набор</span>
+              </div>
+              <div class="news-title">Запись в летние секции открыта</div>
+              <p class="news-body">
+                С 1 июня стартует запись в летние спортивные секции для детей и
+                взрослых. Более 20 направлений, гибкое расписание.
+              </p>
+              <a href="#" class="news-more">Подробнее</a>
+            </div>
+            <div class="news-card">
+              <div class="news-meta">
+                <span class="news-date">24 апр. 2025</span
+                ><span class="news-cat">Событие</span>
+              </div>
+              <div class="news-title">
+                День открытых дверей: знакомство с тренерами
+              </div>
+              <p class="news-body">
+                Приходите познакомиться с тренерами, осмотреть залы, задать
+                вопросы. Вход свободный для всей семьи.
+              </p>
+              <a href="#" class="news-more">Подробнее</a>
+            </div>
+            <div class="news-card">
+              <div class="news-meta">
+                <span class="news-date">15 апр. 2025</span
+                ><span class="news-cat">Результаты</span>
+              </div>
+              <div class="news-title">
+                Наши спортсмены взяли золото на региональных играх
+              </div>
+              <p class="news-body">
+                Команда «Виктории» завоевала 5 золотых медалей на региональных
+                спортивных играх по пяти видам спорта.
+              </p>
+              <a href="#" class="news-more">Подробнее</a>
+            </div>
+            <div class="news-card">
+              <div class="news-meta">
+                <span class="news-date">7 апр. 2025</span
+                ><span class="news-cat">Инфраструктура</span>
+              </div>
+              <div class="news-title">
+                Обновление тренажёрного зала завершено
+              </div>
+              <p class="news-body">
+                Установлено новое оборудование ведущих мировых производителей.
+                Зал расширен до 800 кв.м. с удобным зонированием.
+              </p>
+              <a href="#" class="news-more">Подробнее</a>
+            </div>
+            <div class="news-card">
+              <div class="news-meta">
+                <span class="news-date">28 мар. 2025</span
+                ><span class="news-cat">Мастер-класс</span>
+              </div>
+              <div class="news-title">
+                Мастер-класс от мастера спорта по дзюдо
+              </div>
+              <p class="news-body">
+                Заслуженный мастер спорта проведёт открытый мастер-класс по
+                технике дзюдо. Запись обязательна.
+              </p>
+              <a href="#" class="news-more">Подробнее</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="services" class="section" style="background: var(--off)">
+      <div class="wrap">
+        <div class="section-hd">
+          <div class="section-hd-l">
+            <span class="eyebrow">Подробнее о секциях</span>
+            <h2 class="h2">Услуги и правила<br />по видам деятельности</h2>
+          </div>
+        </div>
+        <div class="svc-grid">
+          <div class="svc-block">
+            <div class="svc-head">
+              <div class="svc-name">Плавание</div>
+              <div class="svc-tag">Оздоровительное / Спортивное</div>
+            </div>
+            <p class="svc-desc">
+              Занятия проводятся в бассейнах 50 и 25 метров. Предусмотрены
+              группы для начинающих, спортсменов и детей. Иногородние спортсмены
+              могут воспользоваться гостиницей комплекса.
+            </p>
+            <div class="rules">
+              <div class="rules-title">Правила поведения</div>
+              <ul class="rules-list">
+                <li>Обязательное использование шапочки и очков</li>
+                <li>Запрет входа в воду без разрешения тренера</li>
+                <li>Принять душ перед входом в бассейн</li>
+                <li>Сменная обувь обязательна</li>
+                <li>Запрет прыжков в неотведённых зонах</li>
+              </ul>
+            </div>
+          </div>
+          <div class="svc-block">
+            <div class="svc-head">
+              <div class="svc-name">Единоборства</div>
+              <div class="svc-tag">Бокс / Дзюдо / Самбо</div>
+            </div>
+            <p class="svc-desc">
+              Три зала с татами и боксёрским рингом. Индивидуальные и групповые
+              тренировки. Подготовка к соревнованиям регионального и
+              федерального уровней.
+            </p>
+            <div class="rules">
+              <div class="rules-title">Правила поведения</div>
+              <ul class="rules-list">
+                <li>Обязательное наличие защитной экипировки</li>
+                <li>Уважение к партнёрам по тренировке</li>
+                <li>Вход на татами только в чистой форме</li>
+                <li>Занятия только после медицинского допуска</li>
+              </ul>
+            </div>
+          </div>
+          <div class="svc-block">
+            <div class="svc-head">
+              <div class="svc-name">Командные виды</div>
+              <div class="svc-tag">Волейбол / Баскетбол / Футбол</div>
+            </div>
+            <p class="svc-desc">
+              Аренда залов почасово или в рамках секций. Организация
+              корпоративных турниров и лиг. Профессиональное оборудование,
+              доступна аренда инвентаря.
+            </p>
+            <div class="rules">
+              <div class="rules-title">Правила поведения</div>
+              <ul class="rules-list">
+                <li>Только спортивная обувь без шипов</li>
+                <li>Соблюдение правил вида спорта</li>
+                <li>Ответственность за инвентарь</li>
+                <li>Запрет алкоголя на территории</li>
+              </ul>
+            </div>
+          </div>
+          <div class="svc-block">
+            <div class="svc-head">
+              <div class="svc-name">Фитнес</div>
+              <div class="svc-tag">Тренажёры / Групповые программы</div>
+            </div>
+            <p class="svc-desc">
+              Тренажёрный зал 800 кв.м. Кардио-зона, свободные веса, групповые
+              занятия: йога, пилатес, функциональный тренинг. Персональные
+              тренировки по запросу.
+            </p>
+            <div class="rules">
+              <div class="rules-title">Правила поведения</div>
+              <ul class="rules-list">
+                <li>Полотенце обязательно на всех тренажёрах</li>
+                <li>Возвращать снаряды на место после использования</li>
+                <li>Спортивная форма обязательна</li>
+                <li>Запрет занятий в состоянии алкогольного опьянения</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="schedule" class="section" style="background: var(--white)">
+      <div class="wrap">
+        <div class="section-hd">
+          <div class="section-hd-l">
+            <span class="eyebrow">График занятий</span>
+            <h2 class="h2">Расписание и тренеры</h2>
+          </div>
+        </div>
+
+        <div class="sched-outer">
+          <div class="sched-hdr">
+            <div class="h2" style="color: var(--white); font-size: 1.4rem">
+              Расписание сеансов — вся неделя
+            </div>
+          </div>
+
+          <table class="week-grid">
+            <thead>
+              <tr>
+                <th>Время</th>
+                <th>Пн</th>
+                <th>Вт</th>
+                <th>Ср</th>
+                <th>Чт</th>
+                <th>Пт</th>
+                <th class="weekend">Сб</th>
+                <th class="weekend">Вс</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>07:30–09:00</td>
+                <td></td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Плавание</div>
+                    <span class="sched-badge">Утренний</span>
+                    <div class="sched-cell-meta">Бассейн 50 м · 16+</div>
+                    <div class="sched-cell-coach">А. Карпов</div></span
+                  >
+                </td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>08:00–09:30</td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Плавание</div>
+                    <span class="sched-badge">Группа А</span>
+                    <div class="sched-cell-meta">Бассейн 50 м · 14+</div>
+                    <div class="sched-cell-coach">А. Карпов</div></span
+                  >
+                </td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Плавание</div>
+                    <span class="sched-badge">Дети</span>
+                    <div class="sched-cell-meta">Бассейн 25 м · 6–12</div>
+                    <div class="sched-cell-coach">А. Карпов</div></span
+                  >
+                </td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Фитнес</div>
+                    <span class="sched-badge">Утренний</span>
+                    <div class="sched-cell-meta">Фитнес-зал · 18+</div>
+                    <div class="sched-cell-coach">О. Власова</div></span
+                  >
+                </td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Плавание</div>
+                    <span class="sched-badge">Группа А</span>
+                    <div class="sched-cell-meta">Бассейн 50 м · 14+</div>
+                    <div class="sched-cell-coach">А. Карпов</div></span
+                  >
+                </td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>09:00–10:30</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Плавание</div>
+                    <span class="sched-badge">Семейное</span>
+                    <div class="sched-cell-meta">Бассейн 25 м · 3+</div></span
+                  >
+                </td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Плавание</div>
+                    <span class="sched-badge">Открытое</span>
+                    <div class="sched-cell-meta">Бассейн 50 м · 6+</div></span
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td>09:30–11:00</td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Йога</div>
+                    <span class="sched-badge">Начинающие</span>
+                    <div class="sched-cell-meta">Зал № 3 · 16+</div>
+                    <div class="sched-cell-coach">О. Власова</div></span
+                  >
+                </td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Йога</div>
+                    <span class="sched-badge">Продвинутые</span>
+                    <div class="sched-cell-meta">Зал № 3 · 18+</div>
+                    <div class="sched-cell-coach">О. Власова</div></span
+                  >
+                </td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>10:00–11:30</td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Бокс</div>
+                    <span class="sched-badge">Спорт</span>
+                    <div class="sched-cell-meta">Зал единоборств · 12+</div>
+                    <div class="sched-cell-coach">Д. Некрасов</div></span
+                  >
+                </td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Баскетбол</div>
+                    <span class="sched-badge">Спорт</span>
+                    <div class="sched-cell-meta">Зал арены · 14+</div></span
+                  >
+                </td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Гимнастика</div>
+                    <span class="sched-badge">Дети</span>
+                    <div class="sched-cell-meta">Зал № 2 · 5–10</div>
+                    <div class="sched-cell-coach">М. Соколова</div></span
+                  >
+                </td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Бокс</div>
+                    <span class="sched-badge">Спорт</span>
+                    <div class="sched-cell-meta">Зал единоборств · 14+</div>
+                    <div class="sched-cell-coach">Д. Некрасов</div></span
+                  >
+                </td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Мини-футбол</div>
+                    <span class="sched-badge red">Турнир</span>
+                    <div class="sched-cell-meta">Зал арены · 16+</div></span
+                  >
+                </td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Лёгкая атлетика</div>
+                    <span class="sched-badge red">Соревнование</span>
+                    <div class="sched-cell-meta">Манеж · 14+</div></span
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td>11:00–12:30</td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Пилатес</div>
+                    <span class="sched-badge">Оздоровительное</span>
+                    <div class="sched-cell-meta">Зал № 3 · 18+</div>
+                    <div class="sched-cell-coach">О. Власова</div></span
+                  >
+                </td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Йога</div>
+                    <span class="sched-badge">Выходного дня</span>
+                    <div class="sched-cell-meta">Зал № 3 · 18+</div>
+                    <div class="sched-cell-coach">О. Власова</div></span
+                  >
+                </td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Гимнастика</div>
+                    <span class="sched-badge red">Показательные</span>
+                    <div class="sched-cell-meta">Зал № 2 · 5+</div>
+                    <div class="sched-cell-coach">М. Соколова</div></span
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td>12:00–13:30</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Йога</div>
+                    <span class="sched-badge">Оздоровительное</span>
+                    <div class="sched-cell-meta">Зал № 3 · 18+</div>
+                    <div class="sched-cell-coach">О. Власова</div></span
+                  >
+                </td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>13:00–14:30</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Дзюдо</div>
+                    <span class="sched-badge">Открытая тр.</span>
+                    <div class="sched-cell-meta">Зал татами · 10+</div>
+                    <div class="sched-cell-coach">Д. Некрасов</div></span
+                  >
+                </td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>14:00–15:30</td>
+                <td></td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Лёгкая атлетика</div>
+                    <span class="sched-badge">Юноши</span>
+                    <div class="sched-cell-meta">Манеж · 12+</div></span
+                  >
+                </td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Баскетбол</div>
+                    <span class="sched-badge">3×3</span>
+                    <div class="sched-cell-meta">Зал арены · 14+</div></span
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td>15:00–16:30</td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Гимнастика</div>
+                    <span class="sched-badge">Дети</span>
+                    <div class="sched-cell-meta">Зал № 2 · 5–10</div>
+                    <div class="sched-cell-coach">М. Соколова</div></span
+                  >
+                </td>
+                <td></td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Самбо</div>
+                    <span class="sched-badge">Взрослые</span>
+                    <div class="sched-cell-meta">Зал татами · 18+</div>
+                    <div class="sched-cell-coach">Д. Некрасов</div></span
+                  >
+                </td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>16:00–17:30</td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Гимнастика</div>
+                    <span class="sched-badge">Группа Б</span>
+                    <div class="sched-cell-meta">Зал № 2 · 8–14</div>
+                    <div class="sched-cell-coach">М. Соколова</div></span
+                  >
+                </td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Бокс</div>
+                    <span class="sched-badge">Дети</span>
+                    <div class="sched-cell-meta">Зал единоборств · 8–14</div>
+                    <div class="sched-cell-coach">Д. Некрасов</div></span
+                  >
+                </td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Баскетбол</div>
+                    <span class="sched-badge">Спорт</span>
+                    <div class="sched-cell-meta">Зал арены · 14+</div></span
+                  >
+                </td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Йога</div>
+                    <span class="sched-badge">Восстановительная</span>
+                    <div class="sched-cell-meta">Зал № 3 · 18+</div>
+                    <div class="sched-cell-coach">О. Власова</div></span
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td>17:00–18:30</td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Волейбол</div>
+                    <span class="sched-badge">Любители</span>
+                    <div class="sched-cell-meta">Зал арены · 16+</div></span
+                  >
+                </td>
+                <td></td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Плавание</div>
+                    <span class="sched-badge">Группа Б</span>
+                    <div class="sched-cell-meta">Бассейн 50 м · 14+</div>
+                    <div class="sched-cell-coach">А. Карпов</div></span
+                  >
+                </td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Гимнастика</div>
+                    <span class="sched-badge">Группа А</span>
+                    <div class="sched-cell-meta">Зал № 2 · 10–16</div>
+                    <div class="sched-cell-coach">М. Соколова</div></span
+                  >
+                </td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Фитнес</div>
+                    <span class="sched-badge">Групповое</span>
+                    <div class="sched-cell-meta">Фитнес-зал · 18+</div></span
+                  >
+                </td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>17:30–19:00</td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Дзюдо</div>
+                    <span class="sched-badge">Юноши</span>
+                    <div class="sched-cell-meta">Зал татами · 10–16</div>
+                    <div class="sched-cell-coach">Д. Некрасов</div></span
+                  >
+                </td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>18:00–19:30</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Мини-футбол</div>
+                    <span class="sched-badge">Любители</span>
+                    <div class="sched-cell-meta">Зал арены · 16+</div></span
+                  >
+                </td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>18:30–20:00</td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Плавание</div>
+                    <span class="sched-badge">Взрослые</span>
+                    <div class="sched-cell-meta">Бассейн 25 м · 18+</div>
+                    <div class="sched-cell-coach">А. Карпов</div></span
+                  >
+                </td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>19:00–20:30</td>
+                <td></td>
+                <td></td>
+                <td>
+                  <span class="sched-cell"
+                    ><div class="sched-sport-name">Плавание</div>
+                    <span class="sched-badge">Вечерний</span>
+                    <div class="sched-cell-meta">Бассейн 25 м · 18+</div></span
+                  >
+                </td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+
+          
+          <div class="sched-cards">
+            <div class="sched-day-block">
+              <div class="sched-day-title">Понедельник</div>
+              <div class="sched-row">
+                <div class="sched-row-time">08:00–09:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Плавание</div>
+                  <span class="sched-badge">Группа А</span>
+                  <div class="sched-cell-meta">Бассейн 50 м · 14+</div>
+                  <div class="sched-cell-coach">А. Карпов</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">09:30–11:00</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Йога</div>
+                  <span class="sched-badge">Начинающие</span>
+                  <div class="sched-cell-meta">Зал № 3 · 16+</div>
+                  <div class="sched-cell-coach">О. Власова</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">10:00–11:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Бокс</div>
+                  <span class="sched-badge">Спорт</span>
+                  <div class="sched-cell-meta">Зал единоборств · 12+</div>
+                  <div class="sched-cell-coach">Д. Некрасов</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">15:00–16:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Гимнастика</div>
+                  <span class="sched-badge">Дети</span>
+                  <div class="sched-cell-meta">Зал № 2 · 5–10</div>
+                  <div class="sched-cell-coach">М. Соколова</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">17:00–18:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Волейбол</div>
+                  <span class="sched-badge">Любители</span>
+                  <div class="sched-cell-meta">Зал арены · 16+</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">18:30–20:00</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Плавание</div>
+                  <span class="sched-badge">Взрослые</span>
+                  <div class="sched-cell-meta">Бассейн 25 м · 18+</div>
+                  <div class="sched-cell-coach">А. Карпов</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sched-day-block">
+              <div class="sched-day-title">Вторник</div>
+              <div class="sched-row">
+                <div class="sched-row-time">08:00–09:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Плавание</div>
+                  <span class="sched-badge">Дети</span>
+                  <div class="sched-cell-meta">Бассейн 25 м · 6–12</div>
+                  <div class="sched-cell-coach">А. Карпов</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">10:00–11:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Баскетбол</div>
+                  <span class="sched-badge">Спорт</span>
+                  <div class="sched-cell-meta">Зал арены · 14+</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">11:00–12:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Пилатес</div>
+                  <span class="sched-badge">Оздоровительное</span>
+                  <div class="sched-cell-meta">Зал № 3 · 18+</div>
+                  <div class="sched-cell-coach">О. Власова</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">16:00–17:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Гимнастика</div>
+                  <span class="sched-badge">Группа Б</span>
+                  <div class="sched-cell-meta">Зал № 2 · 8–14</div>
+                  <div class="sched-cell-coach">М. Соколова</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">17:30–19:00</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Дзюдо</div>
+                  <span class="sched-badge">Юноши</span>
+                  <div class="sched-cell-meta">Зал татами · 10–16</div>
+                  <div class="sched-cell-coach">Д. Некрасов</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sched-day-block">
+              <div class="sched-day-title">Среда</div>
+              <div class="sched-row">
+                <div class="sched-row-time">07:30–09:00</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Плавание</div>
+                  <span class="sched-badge">Утренний</span>
+                  <div class="sched-cell-meta">Бассейн 50 м · 16+</div>
+                  <div class="sched-cell-coach">А. Карпов</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">09:30–11:00</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Йога</div>
+                  <span class="sched-badge">Продвинутые</span>
+                  <div class="sched-cell-meta">Зал № 3 · 18+</div>
+                  <div class="sched-cell-coach">О. Власова</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">14:00–15:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Лёгкая атлетика</div>
+                  <span class="sched-badge">Юноши</span>
+                  <div class="sched-cell-meta">Манеж · 12+</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">16:00–17:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Бокс</div>
+                  <span class="sched-badge">Дети</span>
+                  <div class="sched-cell-meta">Зал единоборств · 8–14</div>
+                  <div class="sched-cell-coach">Д. Некрасов</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">19:00–20:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Плавание</div>
+                  <span class="sched-badge">Вечерний</span>
+                  <div class="sched-cell-meta">Бассейн 25 м · 18+</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sched-day-block">
+              <div class="sched-day-title">Четверг</div>
+              <div class="sched-row">
+                <div class="sched-row-time">08:00–09:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Фитнес</div>
+                  <span class="sched-badge">Утренний</span>
+                  <div class="sched-cell-meta">Фитнес-зал · 18+</div>
+                  <div class="sched-cell-coach">О. Власова</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">10:00–11:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Гимнастика</div>
+                  <span class="sched-badge">Дети</span>
+                  <div class="sched-cell-meta">Зал № 2 · 5–10</div>
+                  <div class="sched-cell-coach">М. Соколова</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">15:00–16:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Самбо</div>
+                  <span class="sched-badge">Взрослые</span>
+                  <div class="sched-cell-meta">Зал татами · 18+</div>
+                  <div class="sched-cell-coach">Д. Некрасов</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">17:00–18:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Плавание</div>
+                  <span class="sched-badge">Группа Б</span>
+                  <div class="sched-cell-meta">Бассейн 50 м · 14+</div>
+                  <div class="sched-cell-coach">А. Карпов</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">18:00–19:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Мини-футбол</div>
+                  <span class="sched-badge">Любители</span>
+                  <div class="sched-cell-meta">Зал арены · 16+</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sched-day-block">
+              <div class="sched-day-title">Пятница</div>
+              <div class="sched-row">
+                <div class="sched-row-time">08:00–09:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Плавание</div>
+                  <span class="sched-badge">Группа А</span>
+                  <div class="sched-cell-meta">Бассейн 50 м · 14+</div>
+                  <div class="sched-cell-coach">А. Карпов</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">10:00–11:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Бокс</div>
+                  <span class="sched-badge">Спорт</span>
+                  <div class="sched-cell-meta">Зал единоборств · 14+</div>
+                  <div class="sched-cell-coach">Д. Некрасов</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">12:00–13:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Йога</div>
+                  <span class="sched-badge">Оздоровительное</span>
+                  <div class="sched-cell-meta">Зал № 3 · 18+</div>
+                  <div class="sched-cell-coach">О. Власова</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">16:00–17:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Баскетбол</div>
+                  <span class="sched-badge">Спорт</span>
+                  <div class="sched-cell-meta">Зал арены · 14+</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">17:30–19:00</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Гимнастика</div>
+                  <span class="sched-badge">Группа А</span>
+                  <div class="sched-cell-meta">Зал № 2 · 10–16</div>
+                  <div class="sched-cell-coach">М. Соколова</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sched-day-block">
+              <div class="sched-day-title weekend">Суббота</div>
+              <div class="sched-row">
+                <div class="sched-row-time">09:00–10:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Плавание</div>
+                  <span class="sched-badge">Семейное</span>
+                  <div class="sched-cell-meta">Бассейн 25 м · 3+</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">10:00–12:00</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Мини-футбол</div>
+                  <span class="sched-badge red">Турнир</span>
+                  <div class="sched-cell-meta">Зал арены · 16+</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">11:00–12:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Йога</div>
+                  <span class="sched-badge">Выходного дня</span>
+                  <div class="sched-cell-meta">Зал № 3 · 18+</div>
+                  <div class="sched-cell-coach">О. Власова</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">13:00–14:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Дзюдо</div>
+                  <span class="sched-badge">Открытая тр.</span>
+                  <div class="sched-cell-meta">Зал татами · 10+</div>
+                  <div class="sched-cell-coach">Д. Некрасов</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">17:00–18:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Фитнес</div>
+                  <span class="sched-badge">Групповое</span>
+                  <div class="sched-cell-meta">Фитнес-зал · 18+</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sched-day-block">
+              <div class="sched-day-title weekend">Воскресенье</div>
+              <div class="sched-row">
+                <div class="sched-row-time">09:00–10:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Плавание</div>
+                  <span class="sched-badge">Открытое</span>
+                  <div class="sched-cell-meta">Бассейн 50 м · 6+</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">10:00–11:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Лёгкая атлетика</div>
+                  <span class="sched-badge red">Соревнование</span>
+                  <div class="sched-cell-meta">Манеж · 14+</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">11:00–12:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Гимнастика</div>
+                  <span class="sched-badge red">Показательные</span>
+                  <div class="sched-cell-meta">Зал № 2 · 5+</div>
+                  <div class="sched-cell-coach">М. Соколова</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">14:00–16:00</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Баскетбол</div>
+                  <span class="sched-badge">3×3</span>
+                  <div class="sched-cell-meta">Зал арены · 14+</div>
+                </div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-row-time">16:00–17:30</div>
+                <div class="sched-row-info">
+                  <div class="sched-sport-name">Йога</div>
+                  <span class="sched-badge">Восстановительная</span>
+                  <div class="sched-cell-meta">Зал № 3 · 18+</div>
+                  <div class="sched-cell-coach">О. Власова</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="coaches-section">
+          <div class="coaches-grid">
+            <div class="coaches-hdr-row">Тренерский состав</div>
+            <div class="coach-item">
+              <div class="coach-av">АК</div>
+              <div class="coach-name">Алексей Карпов</div>
+              <div class="coach-sport">Плавание</div>
+              <p class="coach-bio">
+                МС России, тренер высшей категории. 18 лет опыта. 14 призёров
+                чемпионата страны.
+              </p>
+            </div>
+            <div class="coach-item">
+              <div class="coach-av">МС</div>
+              <div class="coach-name">Марина Соколова</div>
+              <div class="coach-sport">Гимнастика</div>
+              <p class="coach-bio">
+                КМС, тренер 1 категории. 12 лет опыта. Победитель Всероссийских
+                соревнований.
+              </p>
+            </div>
+            <div class="coach-item">
+              <div class="coach-av">ДН</div>
+              <div class="coach-name">Дмитрий Некрасов</div>
+              <div class="coach-sport">Единоборства</div>
+              <p class="coach-bio">
+                МСМК по боксу. Тренер сборной региона. 22 года опыта. 3 мастера
+                спорта.
+              </p>
+            </div>
+            <div class="coach-item">
+              <div class="coach-av">ОВ</div>
+              <div class="coach-name">Ольга Власова</div>
+              <div class="coach-sport">Фитнес / Йога</div>
+              <p class="coach-bio">
+                Сертифицированный тренер, преподаватель йоги. 9 лет в индустрии.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="docs" class="section" style="background: var(--off)">
+      <div class="wrap">
+        <span class="eyebrow">Документы организации</span>
+        <h2 class="h2" style="margin-top: 8px">Основная документация</h2>
+        <div class="docs-grid">
+          <div class="doc-card">
+            <div class="doc-file">PDF</div>
+            <div class="doc-title">Устав организации</div>
+            <p class="doc-desc">
+              Основной документ, определяющий статус, цели и порядок работы
+              дворца спорта «Олимп».
+            </p>
+            <button class="doc-dl">Скачать</button>
+          </div>
+          <div class="doc-card">
+            <div class="doc-file">PDF</div>
+            <div class="doc-title">Правила внутреннего распорядка</div>
+            <p class="doc-desc">
+              Правила поведения посетителей, режим работы, порядок пользования
+              объектами комплекса.
+            </p>
+            <button class="doc-dl">Скачать</button>
+          </div>
+          <div class="doc-card">
+            <div class="doc-file">PDF</div>
+            <div class="doc-title">Прейскурант услуг</div>
+            <p class="doc-desc">
+              Актуальные цены на все виды услуг, абонементы, разовые посещения и
+              аренду площадок.
+            </p>
+            <button class="doc-dl">Скачать</button>
+          </div>
+          <div class="doc-card">
+            <div class="doc-file">DOC</div>
+            <div class="doc-title">Заявление на зачисление</div>
+            <p class="doc-desc">
+              Форма заявления для записи в секции и группы дворца спорта. Сдайте
+              в администрацию.
+            </p>
+            <button class="doc-dl">Скачать</button>
+          </div>
+          <div class="doc-card">
+            <div class="doc-file">PDF</div>
+            <div class="doc-title">Политика конфиденциальности</div>
+            <p class="doc-desc">
+              Обработка персональных данных посетителей в соответствии с ФЗ-152.
+            </p>
+            <button class="doc-dl">Скачать</button>
+          </div>
+          <div class="doc-card">
+            <div class="doc-file">PDF</div>
+            <div class="doc-title">Лицензии и сертификаты</div>
+            <p class="doc-desc">
+              Документы, подтверждающие право деятельности и соответствие
+              стандартам качества.
+            </p>
+            <button class="doc-dl">Скачать</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <footer id="footer">
+      <div class="wrap">
+        <div class="ft-main">
+          <div>
+            <div class="ft-brand-logo">
+              <div
+                class="logo-mark"
+                style="background: none; overflow: hidden; padding: 0"
+              >
+                <img
+                  src="img/logo.png"
+                  alt="Олимп"
+                />
+              </div>
+              <div>
+                <div class="logo-name">Олимп</div>
+                <div class="logo-sub">Дворец спорта</div>
+              </div>
+            </div>
+            <p class="ft-desc">
+              Современный многофункциональный спортивный комплекс. Здесь каждый
+              найдёт свой путь к достижениям.
+            </p>
+            <div class="socials">
+              <a href="#" class="soc-btn" title="ВКонтакте">ВК</a>
+              <a href="#" class="soc-btn" title="Telegram">TG</a>
+              <a href="#" class="soc-btn" title="YouTube">YT</a>
+              <a href="#" class="soc-btn" title="Одноклассники">ОК</a>
+            </div>
+          </div>
+          <div>
+            <div class="ft-col-title">Навигация</div>
+            <ul class="ft-nav-list">
+              <li><a href="#hero">Главная</a></li>
+              <li><a href="#activities">Виды спорта</a></li>
+              <li><a href="#news">Новости</a></li>
+              <li><a href="#services">Секции</a></li>
+              <li><a href="#schedule">Расписание</a></li>
+              <li><a href="#docs">Документы</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="ft-col-title">Контакты</div>
+            <ul class="ft-contact-list">
+              <li>
+                <span class="cl">Организация</span>МАУ «Дворец спорта Олимп»
+              </li>
+              <li>
+                <span class="cl">Адрес</span>г. Москва, ул. Спортивная, д. 12
+              </li>
+              <li><span class="cl">Телефон</span>+7 (495) 123-45-67</li>
+              <li><span class="cl">E-mail</span>info@victoria-sport.ru</li>
+              <li><span class="cl">Режим работы</span>Пн–Вс: 08:00–22:00</li>
+            </ul>
+          </div>
+          <div>
+            <div class="ft-col-title">Для иногородних</div>
+            <ul class="ft-nav-list">
+              <li><a href="#modal-register">Регистрация</a></li>
+              <li><a href="#">Гостиница комплекса</a></li>
+              <li><a href="#">Условия проживания</a></li>
+              <li><a href="#">Как добраться</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="ft-gov">
+          <span class="ft-gov-lbl">Порталы:</span>
+          <a
+            href="https://gosuslugi.ru"
+            target="_blank"
+            rel="noopener"
+            class="gov-link"
+            >Госуслуги</a
+          >
+          <a
+            href="https://sport.gov.ru"
+            target="_blank"
+            rel="noopener"
+            class="gov-link"
+            >Минспорта России</a
+          >
+          <a
+            href="https://mos.ru"
+            target="_blank"
+            rel="noopener"
+            class="gov-link"
+            >Mos.ru</a
+          >
+          <a href="#" class="gov-link">Реестр объектов</a>
+        </div>
+        <div class="ft-bottom">
+          <span class="copyright"
+            >&copy; 2026 МАУ «Дворец спорта Олимп». Все права защищены.</span
+          >
+          <a href="#hero" class="back-top">Наверх</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
